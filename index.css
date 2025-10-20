@@ -1,0 +1,120 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: black;
+}
+
+/* NAV-BAR  */
+
+.nav-bar {
+  height: 4rem;
+  background-color: black;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.icon {
+  font-size: 2rem;
+  margin-left: 1.5rem;
+  cursor: pointer;
+}
+
+.nav-bar input {
+  width: 20rem;
+  height: 2rem;
+  background-color: rgb(74, 69, 69);
+  border: none;
+  font-size: 1.5rem;
+  margin-left: 1rem;
+  color: white;
+  border-right: 1px solid rgb(201, 195, 195);
+}
+
+.nav-bar input:focus {
+  outline: none;
+}
+
+#search {
+  width: 30rem;
+  height: 2.8rem;
+  border-radius: 2rem;
+  background-color: rgb(74, 69, 69);
+  border: 1px solid black;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+#search-icon {
+  font-size: 1.5rem;
+  margin-left: 1rem;
+  cursor: pointer;
+}
+
+.btns {
+  color: black;
+  background-color: white;
+  padding: 0.4rem 1rem;
+  border-radius: 1rem;
+  font-weight: bold;
+  margin-left: 13rem;
+  cursor: pointer;
+}
+
+.btns:hover {
+  font-size: 1.05rem;
+}
+
+#install-btn {
+  display: flex;
+  color: rgba(255, 255, 255, 0.8);
+  padding: 0px 1rem;
+  cursor: pointer;
+}
+
+#install-btn div {
+  margin-left: 0.5rem;
+}
+
+#install-btn:hover {
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 1);
+}
+
+.side-icon {
+  margin-left: 1rem;
+  color: rgba(255, 255, 255, 0.8);
+  cursor: pointer;
+}
+
+.side-icon:hover {
+  color: rgba(255, 255, 255, 1);
+}
+
+/* main  */
+
+main {
+  width: 100%;
+  height: 90vh;
+  display: grid;
+  grid-template-columns: 18rem 38rem auto;
+  grid-template-rows: repeat(6, 1fr);
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+#side-bar-right {
+  background-color: #212529;
+  border-top-left-radius: 1rem;
+  grid-row: 1 / span 5;
+}
+
+#play-bar {
+  background-color: #212529;
+  grid-column: 1 / span 3;
+}

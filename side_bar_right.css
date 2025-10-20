@@ -1,0 +1,18 @@
+.song-name {
+  color: white;
+  margin-left: 1rem;
+  cursor: pointer;
+}
+
+.song-name:hover {
+  text-decoration: underline;
+}
+#side-bar-right img {
+  margin-left: 1rem;
+  border-radius: 1rem;
+  cursor: pointer;
+}
+
+#side-bar-right img:hover {
+  opacity: 0.7;
+}
